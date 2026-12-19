@@ -156,5 +156,12 @@ Entries:
   id: 5701
   time: '2026-12-19T22:16:20.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/57
+- author: malyhob
+  changes:
+  - message: Dragons can now go 10 minutes without placing a new rift.
+    type: Tweak
+  id: 5801
+  time: '2026-12-19T22:20:47.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/58
 Order: -1
 
