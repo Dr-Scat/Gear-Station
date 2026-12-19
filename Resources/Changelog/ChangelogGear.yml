@@ -149,5 +149,12 @@ Entries:
   id: 5501
   time: '2026-12-12T14:09:34.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/55
+- author: malyhob
+  changes:
+  - message: Paramedics no longer spawn mindshielded.
+    type: Tweak
+  id: 5701
+  time: '2026-12-19T22:16:20.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/57
 Order: -1
 
