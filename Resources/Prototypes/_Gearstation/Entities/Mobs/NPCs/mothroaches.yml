@@ -11,3 +11,30 @@
   - type: GhostRole
     name: Aced Mothroach
     description: A cute but intoxicated mothroach.
+
+#random spawner - add variations to the list
+- type: entityTable
+  id: RandomMothroach
+  table: !type:GroupSelector
+    children:
+    - id: MobMothroach
+    - !type:GroupSelector
+      weight: 0.5
+      children:
+      - id: MobMothroachAced
+
+- type: entity
+  parent: MarkerBase
+  id: RandomMothroachSpawner
+  name: Mothroach Spawner
+  suffix: Random
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - sprite: Mobs/Animals/Insects/mothroach/mothroach.rsi
+      state: mothroach
+  - type: EntityTableSpawner
+    offset: 0.2
+    table: !type:NestedSelector
+      tableId: RandomMothroach
