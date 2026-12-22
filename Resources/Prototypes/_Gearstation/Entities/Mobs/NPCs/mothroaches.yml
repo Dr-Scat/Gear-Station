@@ -8,9 +8,6 @@
     sprite: _Gearstation/Mobs/Animals/mothroach/bar.rsi
   - type: Clothing
     sprite: _Gearstation/Mobs/Animals/mothroach/bar.rsi
-  - type: GhostRole
-    name: Bar Mothroach
-    description: A cute but intoxicated mothroach.
 
 #random spawner - add variations to the list
 - type: entityTable
