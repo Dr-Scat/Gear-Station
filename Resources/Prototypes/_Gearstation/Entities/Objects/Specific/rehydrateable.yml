@@ -1,0 +1,8 @@
+- type: entity
+  parent: MothroachCube
+  id: MothroachCubeAced
+  name: aced mothroach cube
+  components:
+  - type: Rehydratable
+    possibleSpawns:
+    - MobMothroachAced
