@@ -1,15 +1,15 @@
 - type: entity
-  name: aced mothroach
+  name: bar mothroach
   parent: MobMothroach
-  id: MobMothroachAced
+  id: MobMothroachBar
   description: This is the adorable by-product of multiple attempts at genetically mixing mothpeople with cockroaches. Strangely attracted to the scent of alcohol, blue for an amazing reason.
   components:
   - type: Sprite
-    sprite: _Gearstation/Mobs/Animals/mothroach/aced.rsi
+    sprite: _Gearstation/Mobs/Animals/mothroach/bar.rsi
   - type: Clothing
-    sprite: _Gearstation/Mobs/Animals/mothroach/aced.rsi
+    sprite: _Gearstation/Mobs/Animals/mothroach/bar.rsi
   - type: GhostRole
-    name: Aced Mothroach
+    name: Bar Mothroach
     description: A cute but intoxicated mothroach.
 
 #random spawner - add variations to the list
@@ -21,7 +21,7 @@
     - !type:GroupSelector
       weight: 0.5
       children:
-      - id: MobMothroachAced
+      - id: MobMothroachBar
 
 - type: entity
   parent: MarkerBase
