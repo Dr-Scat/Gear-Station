@@ -1,7 +1,7 @@
 meta:
   format: 7
   category: Grid
-  engineVersion: 295.0.0
+  engineVersion: 295.0.3
   forkId: ""
   forkVersion: ""
   time: 12/12/2026 17:59:50
@@ -859,7 +859,7 @@ entities:
           - DoorBolt
 - proto: AirlockExternalGlassLocked
   entities:
-  - uid: 80
+  - uid: 78
     components:
     - type: Transform
       parent: 1
@@ -11789,13 +11789,6 @@ entities:
           - Forward
         - - Middle
           - Off
-- proto: VendingMachineBooze
-  entities:
-  - uid: 2512
-    components:
-    - type: Transform
-      parent: 1
-      pos: 29.5,2.5
 - proto: VendingMachineChefvend
   entities:
   - uid: 1690
