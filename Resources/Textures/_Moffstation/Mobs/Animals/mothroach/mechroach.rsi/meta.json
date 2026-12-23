@@ -18,7 +18,7 @@
             "name": "mothroach-moving",
             "directions": 4,
             "delays": [
-                [    
+                [
                     0.2,
                     0.2,
                     0.2
