@@ -163,5 +163,12 @@ Entries:
   id: 5801
   time: '2026-12-19T22:20:47.000000+00:00'
   url: https://github.com/gear-station/Gear-Station/pull/58
+- author: Saver310
+  changes:
+  - message: Added a new bar variant of the mothroach.
+    type: Add
+  id: 6001
+  time: '2026-12-23T19:50:44.000000+00:00'
+  url: https://github.com/gear-station/Gear-Station/pull/60
 Order: -1
 
