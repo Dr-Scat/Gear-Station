@@ -17,11 +17,13 @@
       time: 10h # Starlight
     - !type:OverallPlaytimeRequirement
       time: 20h # Starlight
-    - !type:TraitsRequirement # Starlight
-      traits:
-        - Iterator
-        - Muted
-      inverted: true
+# Gear_Start_Role_Redo
+#    - !type:TraitsRequirement # Starlight
+#      traits:
+#        - Iterator
+#        - Muted
+#      inverted: true
+# Gear_Stop_Role_Redo
   weight: 10
   startingGear: CMOGear
   icon: "JobIconChiefMedicalOfficer"

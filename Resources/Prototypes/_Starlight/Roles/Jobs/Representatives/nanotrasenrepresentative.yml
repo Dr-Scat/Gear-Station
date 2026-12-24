@@ -13,11 +13,13 @@
     #- !type:RolesRequirement
     #  proto: ExtRolesReq
     # Gear-end - whitelist
-    - !type:TraitsRequirement
-      traits:
-        - Iterator
-        - Muted
-      inverted: true
+# Gear_Start_Role_Redo
+#    - !type:TraitsRequirement
+#      traits:
+#        - Iterator
+#        - Muted
+#      inverted: true
+# Gear_Stop_Role_Redo
   startingGear: NanoTrasenRepresentativeGear
   icon: JobIconNanoTrasenRepresentative
   rules: job-rules-corporate-aligned

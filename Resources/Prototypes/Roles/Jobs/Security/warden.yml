@@ -6,10 +6,11 @@
   requirements:
     - !type:RoleTimeRequirement
       role: JobSecurityOfficer
-      time: 2.5h # Starlight
-    - !type:RoleTimeRequirement
-      role: JobDetective # Starlight
-      time: 2.5h # Starlight
+      time: 5h # Gear_Start_Role_Redo
+#    - !type:RoleTimeRequirement
+#      role: JobDetective # Starlight
+#      time: 2.5h # Starlight
+# Gear_Stop_Role_Redo
   weight: 5
   startingGear: WardenGear
   icon: "JobIconWarden"

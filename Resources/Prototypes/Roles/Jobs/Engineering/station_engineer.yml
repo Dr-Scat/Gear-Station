@@ -3,10 +3,12 @@
   name: job-name-engineer
   description: job-description-engineer
   playTimeTracker: JobStationEngineer
-  requirements:
-    - !type:DepartmentTimeRequirement
-      department: Engineering
-      time: 2.5h
+# Gear_Start_Role_Redo
+#  requirements:
+#    - !type:DepartmentTimeRequirement
+#      department: Engineering
+#      time: 2.5h
+# Gear_Stop_Role_Redo
   startingGear: StationEngineerGear
   icon: "JobIconStationEngineer"
   supervisors: job-supervisors-ce

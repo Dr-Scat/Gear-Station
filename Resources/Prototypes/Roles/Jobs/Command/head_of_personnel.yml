@@ -7,16 +7,18 @@
     # Starlight - we've changed basically this whole block to be service instead of captain-lite
     - !type:DepartmentTimeRequirement
       department: Civilian
-      time: 10h # Zirco
+      time: 10h # Gear_Role_Redo
     - !type:DepartmentTimeRequirement
       department: Security
       time: 10h # Starlight
     - !type:OverallPlaytimeRequirement
       time: 30h
-    - !type:TraitsRequirement # Starlight
-      traits:
-        - Iterator
-      inverted: true
+# Gear_Start_Role_Redo
+#- !type:TraitsRequirement # Starlight
+#      traits:
+#        - Iterator
+#      inverted: true
+# Gear_Stop_Role_Redo
   weight: 20
   startingGear: HoPGear
   icon: "JobIconHeadOfPersonnel"

@@ -7,9 +7,11 @@
   - !type:DepartmentTimeRequirement
     department: Security
     time: 10h
-  - !type:RoleTimeRequirement
-    role: JobDetective
-    time: 3h
+# Gear_Start_Role_Redo
+#  - !type:RoleTimeRequirement
+#    role: JobDetective
+#    time: 3h
+# Gear_Stop_Role_Redo
   displayWeight: 2
   icon: "JobIconK9"
   supervisors: job-supervisors-security

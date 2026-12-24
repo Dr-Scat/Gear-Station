@@ -8,18 +8,20 @@
     - !type:RoleTimeRequirement
       role: JobSecurityOfficer
       time: 15h # Starlight
-    - !type:RoleTimeRequirement
-      role: JobDetective
-      time: 1h # Starlight-should know what what detectives atleast do
+# Gear_Start_Role_Redo
+#    - !type:RoleTimeRequirement
+#      role: JobDetective
+#      time: 1h # Starlight-should know what what detectives atleast do
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 30h # Starlight-field leaders should have high sec experience
-    - !type:TraitsRequirement # Starlight
-      traits:
-        - Iterator
-        - Muted
-        - Blindness
-      inverted: true
+      time: 20h # Gear
+#    - !type:TraitsRequirement # Starlight
+#      traits:
+#        - Iterator
+#        - Muted
+#        - Blindness
+#      inverted: true
+# Gear_Stop_Role_Redo
   weight: 5
   startingGear: GunnerySergeantGear
   icon: "JobIconGunnerySergeant"
