@@ -10,7 +10,10 @@
     time: 20h # Gear - Role redo
   - !type:DepartmentTimeRequirement
     department: Security
-    time: 20h # Gear - Role redo
+    time: 20h # Gear-start - Role redo
+  - !type:PopulationRequirement
+    requiredPopulation: 10
+# Gear-end - Role redo
   - !type:TraitsRequirement # Starlight
     traits:
       - Iterator

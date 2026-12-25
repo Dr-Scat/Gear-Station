@@ -11,6 +11,8 @@
     #  proto: StaffAndMentorOnlyRolesReq
     # Gear-end - whitelist
 # Gear-start - Role redo
+    - !type:PopulationRequirement
+      requiredPopulation: 10
 #    - !type:TraitsRequirement
 #      traits:
 #        - Iterator

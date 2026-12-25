@@ -14,6 +14,8 @@
     #  proto: ExtRolesReq
     # Gear-end - whitelist
 # Gear_Start_Role_Redo
+    - !type:PopulationRequirement
+      requiredPopulation: 10
 #    - !type:TraitsRequirement
 #      traits:
 #        - Iterator
