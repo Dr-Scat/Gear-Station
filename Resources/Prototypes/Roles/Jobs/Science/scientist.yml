@@ -3,12 +3,12 @@
   name: job-name-scientist
   description: job-description-scientist
   playTimeTracker: JobScientist
-# Gear_Start_Role_Redo
+# Gear-start - Role redo
 #  requirements:
 #    - !type:DepartmentTimeRequirement
 #      department: Science
 #      time: 2.5h
-# Gear_Stop_Role_Redo
+# Gear-end - Role redo
   startingGear: ScientistGear
   icon: "JobIconScientist"
   supervisors: job-supervisors-rd

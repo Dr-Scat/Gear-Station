@@ -7,10 +7,10 @@
   requirements:
   - !type:DepartmentTimeRequirement
     department: Command
-    time: 20h # Gear_Role_Redo
+    time: 20h # Gear - Role redo
   - !type:DepartmentTimeRequirement
     department: Security
-    time: 20h # Gear_Role_Redo
+    time: 20h # Gear - Role redo
   - !type:TraitsRequirement # Starlight
     traits:
       - Iterator

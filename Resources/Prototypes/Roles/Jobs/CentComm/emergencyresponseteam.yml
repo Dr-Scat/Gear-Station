@@ -9,8 +9,8 @@
     time: 30h
   - !type:DepartmentTimeRequirement
     department: Security
-    time: 20h # Gear_Role_Redo
-# Gear_Start_Role_Redo
+    time: 20h # Gear - Role redo
+# Gear-start - Role redo
 #  - !type:DepartmentTimeRequirement
 #    department: Science
 #    time: 10h
@@ -23,7 +23,7 @@
 #  - !type:DepartmentTimeRequirement
 #    department: Civilian
 #    time: 10h
-# Gear_Stop_Role_Redo
+# Gear-end - Role redo
   setPreference: false
   startingGear: ERTLeaderGearEVA
   icon: "JobIconERTLeader"

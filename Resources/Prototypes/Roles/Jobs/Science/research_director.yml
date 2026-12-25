@@ -7,7 +7,7 @@
   - !type:RoleTimeRequirement
     role: JobScientist
     time: 5h # Starlight
-# Gear_Start_Role_Redo
+# Gear-start - Role redo
 #  - !type:RoleTimeRequirement
 #    role: JobRoboticist
 #    time: 5h # Starlight
@@ -21,7 +21,7 @@
 #      - Iterator
 #      - Muted
 #    inverted: true
-# Gear_Stop_Role_Redo
+# Gear-end - Role redo
   weight: 10
   startingGear: ResearchDirectorGear
   icon: "JobIconResearchDirector"

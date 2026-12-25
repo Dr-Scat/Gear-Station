@@ -3,12 +3,12 @@
   name: job-name-doctor
   description: job-description-doctor
   playTimeTracker: JobMedicalDoctor
-# Gear_Start_Role_Redo
+# Gear-start - Role redo
 #  requirements:
 #    - !type:DepartmentTimeRequirement
 #      department: Medical
 #      time: 2.5h
-# Gear_Stop_Role_Redo
+# Gear-end - Role redo
   startingGear: DoctorGear
   icon: "JobIconMedicalDoctor"
   supervisors: job-supervisors-cmo
