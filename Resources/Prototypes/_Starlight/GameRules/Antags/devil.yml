@@ -4,7 +4,7 @@
   id: Devil
   components:
   - type: GameRule
-    minPlayers: 15
+    minPlayers: 5 # Gear dynamic adjustment
     delay:
       min: 240
       max: 420

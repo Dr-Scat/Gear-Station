@@ -3,7 +3,7 @@
   id: BloodBound
   components:
   - type: GameRule
-    minPlayers: 10
+    minPlayers: 5 # Gear dynamic adjustment
     cancelPresetOnTooFewPlayers: false # Moffstation
     delay:
       min: 240

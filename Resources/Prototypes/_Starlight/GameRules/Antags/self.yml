@@ -4,7 +4,7 @@
   id: SiliconLiberation
   components:
   - type: GameRule
-    minPlayers: 5
+    minPlayers: 1 # Gear dynamic adjustment
     delay:
       min: 240
       max: 420

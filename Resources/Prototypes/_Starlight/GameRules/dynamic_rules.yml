@@ -574,7 +574,7 @@
             rules:
             - Nukeops # Just... don't roll double Nukies.
           - !type:PlayerCountCondition
-            min: 20
+            min: 25 # Gear dynamic adjustment
         - id: Revolutionary
           weight: 6
           prob: 0.40
@@ -618,7 +618,7 @@
           - !type:HasBudgetCondition
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
-            min: 10
+            min: 5 # Gear dynamic adjustment
         - id: SLChangelingLess
           weight: 6
           prob: 0.50
@@ -677,6 +677,10 @@
           prob: 0.85
           conditions:
           - !type:HasBudgetCondition
+          # Gear start - dynamic adjustment
+          - !type:PlayerCountCondition
+            min: 20
+          # Gear end - dynamic adjustment
           - !type:RoundDurationCondition
             min: 1800 # 30 minutes
         - id: NinjaSpawn
@@ -684,6 +688,10 @@
           prob: 0.85
           conditions:
           - !type:HasBudgetCondition
+          # Gear start - dynamic adjustment
+          - !type:PlayerCountCondition
+            min: 15
+          # Gear end - dynamic adjustment
           - !type:RoundDurationCondition
             min: 1800 # 30 minutes
         - id: ParadoxCloneSpawn
@@ -710,7 +718,7 @@
           conditions:
           - !type:HasBudgetCondition
           - !type:PlayerCountCondition
-            min: 20
+            min: 25 # Gear dynamic adjustment
           - !type:RoundDurationCondition
             min: 3000 # 50 minutes
         - id: WizardSpawn
